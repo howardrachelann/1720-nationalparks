@@ -1,0 +1,230 @@
+/*********************** COLOR SCHEME ************************/
+:root {
+  --color-primary: #002868;
+  --color-secondary: #BF0A30;
+  /* series of Grey Scale Colors */
+  --color-mygrey-05: lab(98% 0 0);
+  --color-mygrey-10: lab(97% 0 0);
+  --color-mygrey-20: lab(91% 0 0);
+  --color-mygrey-30: lab(85% 0 0);
+  --color-mygrey-40: lab(66% 0 0);
+  --color-mygrey-50: lab(48% 0 0);
+  --color-mygrey-60: lab(34% 0 0);
+  --color-mygrey-70: lab(27% 0 0);
+  --color-mygrey-80: lab(15% 0 0);
+  --color-mygrey-90: lab(8% 0 0);
+  --color-mygrey-95: lab(3% 0 0);
+}
+
+
+/*********************** BORDER BOX ************************/
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/*********************** Body TAG ************************/
+body {
+  font-family: "Barlow", sans-serif;
+  background-color: #FAF8F5;
+  color: #292D34;
+}
+
+/*********************** HEADER ************************/
+header {
+  padding: 10px 0 10px 10px;
+  display: grid;
+  grid-template-columns: 40px auto 44px ;
+  align-items: end;
+  column-gap: 12px;
+  border-bottom: solid 1px var(--color-primary);
+}
+
+header img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+header span {
+  color: var(--color-secondary);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/*********************** NAVIGATION ************************/
+nav {
+  background-color: var(--color-primary);
+  display: none;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+nav a {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--color-mygrey-05);
+  text-decoration: none;
+  padding: 0.85rem 10px;
+}
+
+nav li.active a {
+  background-color: var(--color-secondary);
+  color: var(--color-mygrey-05);
+}
+
+nav a:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-mygrey-05);
+}
+
+nav.show {
+  display: block;
+}
+
+/********************* HAMBURGER STUFF **********************/
+
+.hamburger {
+  background: none;
+  border: none;
+  color: var(--color-secondary);
+  cursor: pointer;
+  font-size: 2rem;
+  font-family: Verdana;
+}
+
+.hamburger::before {
+  content: "\2630";
+}
+
+.hamburger.show::before {
+  content: "\00D7";
+}
+
+/*********************** MAIN LAYOUT ************************/
+h1 {
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  margin-left: 10px;
+}
+
+/*********************** PARK CARD LAYOUT************************/
+
+.allparks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px 10px;
+  margin: 10px;
+}
+
+.allparks div {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border: solid 1px var(--color-mygrey-20);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding-bottom: 0.75rem;
+}
+
+.allparks section {
+  position: relative;
+}
+
+.allparks img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.allparks h2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.75);
+  color: var(--color-primary);
+  width: 100%;
+  margin: 0;
+  padding: 0.5rem 10px;
+  font-weight: 500;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.allparks p {
+  font-weight: 300;
+  color: var(--color-mygrey-70);
+  margin: 0.5rem 10px;
+}
+
+.allparks p span {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-mygrey-40);
+}
+
+.allparks p.rating {
+  color: #C9A227;
+  font-size: 1.2rem;
+}
+
+.allparks a {
+  display: block;
+  background-color: var(--color-primary);
+  margin: auto 10px 0;
+  text-decoration: none;
+  padding: 0.8rem 0;
+  text-align: center;
+  color: white;
+  border-radius: 99px;
+}
+
+.allparks a:hover {
+  background-color: var(--color-secondary);
+}
+
+/********************** SOCIAL STUFF ***********************/
+.social {
+  display: flex;
+  justify-content: center;
+  column-gap: 8px;
+}
+
+.social img {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.social a {
+  border: solid 1px rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f7f3ee;
+}
+
+.social a:hover {
+  background-color: #f0a7a7;
+}
+
+/********************** FOOTER STUFF ***********************/
+
+footer {
+  background-color: var(--color-primary);
+  color: var(--color-mygrey-05);
+  padding: 1rem 0;
+  text-align: center;
+  font-weight: 200;
+  font-size: 0.75rem;
+}
